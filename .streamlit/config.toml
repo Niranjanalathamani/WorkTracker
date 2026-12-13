@@ -1,0 +1,84 @@
+# Work Tracker Theme Configuration
+# Dual light/dark mode with professional appearance
+
+[theme]
+base = "light"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseRadius = "8px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1rem"
+paddingBottom = "2rem"
+
+# Light mode colors
+[theme.light]
+primaryColor = "#2F5496"
+backgroundColor = "#FAFBFC"
+secondaryBackgroundColor = "#F3F4F6"
+textColor = "#1F2937"
+linkColor = "#2F5496"
+codeTextColor = "#1F2937"
+codeBackgroundColor = "#E5E7EB"
+borderColor = "#D1D5DB"
+
+redColor = "#DC2626"
+orangeColor = "#EA580C"
+yellowColor = "#CA8A04"
+greenColor = "#16A34A"
+blueColor = "#2563EB"
+violetColor = "#7C3AED"
+grayColor = "#6B7280"
+
+greenBackgroundColor = "#DCFCE7"
+greenTextColor = "#15803D"
+
+chartCategoricalColors = ["#2F5496", "#16A34A", "#EA580C", "#7C3AED", "#DC2626", "#CA8A04", "#6B7280"]
+chartSequentialColors = ["#F8FAFC", "#DBEAFE", "#93C5FD", "#60A5FA", "#3B82F6", "#2563EB", "#1D4ED8", "#1E40AF", "#1E3A8A", "#172554"]
+
+[theme.light.sidebar]
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#1E293B"
+codeTextColor = "#F8FAFC"
+codeBackgroundColor = "#1E293B"
+borderColor = "#CBD5E1"
+primaryColor = "#2F5496"
+linkColor = "#60A5FA"
+
+# Dark mode colors
+[theme.dark]
+primaryColor = "#60A5FA"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+linkColor = "#93C5FD"
+codeTextColor = "#F1F5F9"
+codeBackgroundColor = "#0F172A"
+borderColor = "#334155"
+
+redColor = "#EF4444"
+orangeColor = "#F97316"
+yellowColor = "#EAB308"
+greenColor = "#22C55E"
+blueColor = "#3B82F6"
+violetColor = "#A855F7"
+grayColor = "#94A3B8"
+
+greenBackgroundColor = "#064E3B"
+greenTextColor = "#6EE7B7"
+
+chartCategoricalColors = ["#60A5FA", "#22C55E", "#F97316", "#A855F7", "#EF4444", "#EAB308", "#94A3B8"]
+chartSequentialColors = ["#0F172A", "#1E3A8A", "#1E40AF", "#1D4ED8", "#2563EB", "#3B82F6", "#60A5FA", "#93C5FD", "#BFDBFE", "#DBEAFE"]
+
+[theme.dark.sidebar]
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#111827"
+textColor = "#F9FAFB"
+codeTextColor = "#F9FAFB"
+codeBackgroundColor = "#0B1220"
+borderColor = "#1F2937"
+primaryColor = "#60A5FA"
+linkColor = "#93C5FA"
